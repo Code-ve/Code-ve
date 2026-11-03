@@ -7,7 +7,7 @@
 
 💡 I am an AI/ML-focused developer passionate about building practical, scalable, and well-documented software solutions. My interests include **Deep Learning, Computer Vision, NLP, Transformer Architectures, and modern AI development workflows**.
 
-🌱 Currently contributing to open source through **GSSoC 2026** while strengthening my foundations in **Machine Learning, System Design, and Production-Ready AI Development**.
+🌱 Currently contributing to open source through **GSSoC 2026** while strengthening my foundations in **Machine Learning, System Design, and Production-Ready AI Development**. 
 
 ---
 
