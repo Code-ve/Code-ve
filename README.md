@@ -179,7 +179,6 @@ const pradyumn = {
 
 # 🎯 2026 Goals
 
-* Contribute consistently to GSSoC repositories
 * Build production-ready AI projects
 * Strengthen DSA and system design fundamentals
 * Deploy end-to-end AI applications
